@@ -15,7 +15,7 @@ ficha = {
     "email" : input("Ingrese el mail: "),
     "edad" : int(input("Ingrese eamil: "))
 }
-
+#Aqui va el menu principal
 while True:
   print("--- MENU ---")
   print("[1] Ver Ficha")
